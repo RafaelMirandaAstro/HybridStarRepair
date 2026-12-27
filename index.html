@@ -1,0 +1,14 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HybridStarRepair 0.3 para PixInsight</title>
+<style>body{margin:0 auto;padding:7vh 6vw;max-width:780px;background:#0d1924;color:#ebf3fa;font:18px/1.55 system-ui}h1{font-size:clamp(28px,7vw,72px);line-height:1.1;letter-spacing:-.05em;margin:.4em 0}h2{font-size:24px;margin-top:1.6em}a,code,small{color:#8ce4cf;overflow-wrap:anywhere}small{font-weight:bold;letter-spacing:.08em}a.btn{display:inline-block;background:#8ce4cf;color:#102433;text-decoration:none;padding:12px 22px;border-radius:7px;font-weight:bold}footer{margin-top:42px;border-top:1px solid #475867;padding-top:18px;font-size:15px;color:#bfced9}li{margin-bottom:10px}</style>
+<main><small>PIXINSIGHT · VERSIÓN 0.3 EXPERIMENTAL</small><h1>HybridStarRepair</h1>
+<p>Combina dos extracciones de estrellas para corregir los círculos de textura lisa que a veces deja StarXTerminator. El script estima el radio de cada parche y toma de MLStarExtraction una zona ajustada por canal.</p>
+<p><a class="btn" href="HybridStarRepair-20261227.zip" download>Descargar el script · ZIP</a></p>
+<p>Distribución independiente sin firma digital. Revisa el código antes de ejecutarlo. Necesitas disponer de las dos extracciones por separado.</p>
+<h2>Prueba manual</h2><ol><li>Descomprime el ZIP. En <code>src/scripts/HybridStarRepair</code> encontrarás el archivo <code>HybridStarRepair.js</code>.</li>
+<li>Abre tres imágenes lineales del mismo campo, alineadas y con idéntico recorte, canales y escala. Usa los identificadores exactos <code>Original</code> (con estrellas), <code>SX</code> (sin estrellas con StarXTerminator) y <code>MLSE</code> (sin estrellas con MLStarExtraction).</li>
+<li>En PixInsight, elige <b>Script → Execute Script File</b> y selecciona el archivo. Prueba primero con recortes pequeños para limitar el uso de memoria.</li>
+<li>Si hay candidatos aceptados, revisa <code>HSR03_Mascara</code> y compara <code>HSR03_Prueba</code> con SX usando el mismo STF. Los originales se conservan.</li></ol>
+<p>La reparación es una estimación visual. Comprueba los filamentos débiles y los posibles restos estelares antes de continuar. En la prueba con la Huella Fósil, la mejora se apreciaba sobre todo antes de reincorporar las estrellas.</p>
+<h2>Repositorio de pruebas</h2><p>En Resources → Updates → Manage Repositories, añade la dirección siguiente. Ejecuta Check for Updates y reinicia PixInsight. Encontrarás el script en Script → Utilities.</p><code>https://rafaelmirandaastro.github.io/HybridStarRepair/</code>
+<p><a href="updates.xri">Consultar el índice de actualizaciones</a></p>
+<p><a href="Guia.pdf">Guía de instalación y comparativa (PDF)</a></p><footer>Rafael Miranda · Idea original y fundamento metodológico de Ignacio Rodriguez Fernandez. Desarrollo asistido por inteligencia artificial. Edición del 27 de diciembre de 2026.</footer></main></html>
