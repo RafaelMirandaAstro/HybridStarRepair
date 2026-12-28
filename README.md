@@ -11,4 +11,4 @@ En Resources → Updates → Manage Repositories añade la URL completa. El paqu
 
 Abre las vistas lineales Original (con estrellas), SX y MLSE (sin estrellas). Ejecuta Script → Utilities → HybridStarRepair y comprueba HSR03_Mascara y HSR03_Prueba.
 
-Rafael Miranda · Idea original y fundamento metodológico de Ignacio Rodriguez Fernandez · Desarrollo asistido por IA.
+Rafael Miranda · Idea original y fundamento metodológico de Nacho Rodriguez  · Desarrollo asistido por IA.
