@@ -1,6 +1,6 @@
 #feature-id Utilities > HybridStarRepair
 // Autor: Rafael Miranda
-// Idea original y fundamento metodologico: Ignacio Rodriguez Fernandez. Desarrollo asistido por IA.
+// Idea original y fundamento metodologico: Nacho Rodriguez. Desarrollo asistido por IA.
 (function(){
 // HybridStarRepair 0.3 | PixInsight | Script > Execute Script File
 // Tres vistas principales lineales, mismo registro y escala, sin alfa.
