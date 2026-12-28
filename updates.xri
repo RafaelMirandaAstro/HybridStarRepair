@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xri version="1.0">
 <platform os="all" arch="noarch" version="1.9.6:1.9.99">
-<package fileName="HybridStarRepair-20261227.zip" sha1="61554dd1efce91b20aeb47b1734c7dabb7ece30d" type="script" releaseDate="20261227">
+<package fileName="HybridStarRepair-20261227.zip" sha1="cf9a06735589a119c835eb4263ad32aebbdf9965" type="script" releaseDate="20261227">
 <title>HybridStarRepair 0.3</title>
-<description><p>Experimental, sin firma. Combina las vistas lineales Original, SX y MLSE para reparar parches de textura. Idea original y fundamento metodológico de Ignacio Rodriguez Fernandez.</p></description>
+<description><p>Experimental, sin firma. Combina las vistas lineales Original, SX y MLSE para reparar parches de textura. Idea original y fundamento metodológico de Nacho Rodriguez.</p></description>
 </package></platform></xri>
