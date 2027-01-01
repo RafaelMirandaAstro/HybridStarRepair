@@ -36,4 +36,4 @@ Usa las imágenes anteriores al estirado. Las versiones estiradas con MSAS sirve
 
 Conserva las entradas. Las salidas no copian los metadatos ni la solución astrométrica.
 
-Autoría de Rafael Miranda. Idea original y fundamento metodológico de Ignacio Rodríguez Fernández (Nacho). Desarrollo asistido por IA.
+Autoría de Rafael Miranda. Idea original y fundamento metodológico de Nacho Rodriguez. Desarrollo asistido por IA.
